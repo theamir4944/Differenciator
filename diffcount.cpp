@@ -467,6 +467,11 @@ node_t* with_left_delete(node_t* current_node, nodeinfo_t* curnodeinfo) {
 
 }
 
+#undef _CNTYPE
+#undef _CNNVAL
+#undef _CNL
+#undef _CNR
+
 
 node_t* delete_neutral_elems(node_t* current_node) {
 
