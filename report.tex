@@ -1,0 +1,80 @@
+\documentclass{article}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{breqn}
+\usepackage{geometry}\usepackage{float}\geometry{left=5mm, paperwidth=210mm, paperheight=300mm, right=5mm, top=10mm, bottom=10mm}
+\pagestyle{empty}\begin{document}
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{center}
+{\large MIPT FRuKT\par}
+\vspace{0.5cm}
+{\normalsize Kafedra deda\par}
+\end{center}
+
+\vfill
+
+\begin{center}
+\begin{center}\includegraphics[width=0.9\textwidth]{titletex.png}\end{center}{\Large \textbf{ABOUT MY WORK}\par}
+\vspace{0.4cm}
+{\LARGE \textbf{smth really strange, it can differentiate}\par}
+\end{center}
+
+\vfill
+
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+Have been done by:\\
+Student of group 6767\\
+theamir4944
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+\end{minipage}
+
+\vfill
+
+\end{titlepage}
+\section*{Derivative w.r.t. $x$}\subsection*{Original function}
+$$ f(x) = \sin\left(5 \cdot {x}^{3} \cdot 1 \cdot 3 + 9\right) + {\left(\cos\left(1 \cdot 3 \cdot x \cdot 5 \cdot 1 - 7\right)\right)}^{3} $$
+
+\textbf{Simplified function:}
+$$ f(x) = \sin\left({x}^{3} \cdot 15 + 9\right) + {\left(\cos\left(x \cdot 15 - 7\right)\right)}^{3} $$
+
+\textbf{Raw derivative (before simplification):}
+$$ f'(x) = \cos\left({x}^{3} \cdot 15 + 9\right) \cdot \left(3 \cdot {x}^{3 - 1} \cdot 1 \cdot 15 + 0 \cdot {x}^{3} + 0\right) + 3 \cdot {\left(\cos\left(x \cdot 15 - 7\right)\right)}^{3 - 1} \cdot \sin\left(x \cdot 15 - 7\right) \cdot \left(1 \cdot 15 + 0 \cdot x - 0\right) \cdot \left(-1\right) $$
+
+\textbf{Simplification step 1:}
+$$ f'(x) = \cos\left({x}^{3} \cdot 15 + 9\right) \cdot {x}^{2} \cdot 45 + 3 \cdot {\left(\cos\left(x \cdot 15 - 7\right)\right)}^{2} \cdot \sin\left(x \cdot 15 - 7\right) \cdot 15 \cdot \left(-1\right) $$
+
+\textbf{Simplification step 2:}
+$$ f'(x) = \cos\left({x}^{3} \cdot 15 + 9\right) \cdot {x}^{2} \cdot 45 + 3 \cdot {\left(\cos\left(x \cdot 15 - 7\right)\right)}^{2} \cdot \sin\left(x \cdot 15 - 7\right) \cdot \left(-15\right) $$
+
+\textbf{The result:}
+$$ f'(x) = \cos\left({x}^{3} \cdot 15 + 9\right) \cdot {x}^{2} \cdot 45 + 3 \cdot {\left(\cos\left(x \cdot 15 - 7\right)\right)}^{2} \cdot \sin\left(x \cdot 15 - 7\right) \cdot \left(-15\right) $$
+
+\section*{Taylor w.r.t. $x$ at 1}\subsection*{Original function}
+$$ f(x) = \sin\left(5 \cdot {x}^{3} \cdot 1 \cdot 3 + 9\right) + {\left(\cos\left(1 \cdot 3 \cdot x \cdot 5 \cdot 1 - 7\right)\right)}^{3} $$
+
+
+
+$$ f^{(1)}(x) = \cos\left({x}^{3} \cdot 15 + 9\right) \cdot {x}^{2} \cdot 45 + 3 \cdot {\left(\cos\left(x \cdot 15 - 7\right)\right)}^{2} \cdot \sin\left(x \cdot 15 - 7\right) \cdot \left(-15\right) $$
+
+
+
+$$ f^{(2)}(x) = \sin\left({x}^{3} \cdot 15 + 9\right) \cdot {x}^{2} \cdot 45 \cdot \left(-1\right) \cdot {x}^{2} \cdot 45 + x \cdot 90 \cdot \cos\left({x}^{3} \cdot 15 + 9\right) + 2 \cdot \cos\left(x \cdot 15 - 7\right) \cdot \sin\left(x \cdot 15 - 7\right) \cdot \left(-15\right) \cdot 3 \cdot \sin\left(x \cdot 15 - 7\right) \cdot \left(-15\right) + \cos\left(x \cdot 15 - 7\right) \cdot \left(-225\right) \cdot 3 \cdot {\left(\cos\left(x \cdot 15 - 7\right)\right)}^{2} $$
+
+
+
+$$ f^{(3)}(x) = \left(\cos\left({x}^{3} \cdot 15 + 9\right) \cdot {x}^{2} \cdot 45 \cdot {x}^{2} \cdot 45 + x \cdot 90 \cdot \sin\left({x}^{3} \cdot 15 + 9\right)\right) \cdot \left(-1\right) \cdot {x}^{2} \cdot 45 + x \cdot 90 \cdot \sin\left({x}^{3} \cdot 15 + 9\right) \cdot {x}^{2} \cdot 45 \cdot \left(-1\right) + 90 \cdot \cos\left({x}^{3} \cdot 15 + 9\right) + \sin\left({x}^{3} \cdot 15 + 9\right) \cdot {x}^{2} \cdot 45 \cdot \left(-1\right) \cdot x \cdot 90 + \left(\sin\left(x \cdot 15 - 7\right) \cdot \left(-30\right) \cdot \sin\left(x \cdot 15 - 7\right) \cdot \left(-15\right) + \cos\left(x \cdot 15 - 7\right) \cdot \left(-225\right) \cdot 2 \cdot \cos\left(x \cdot 15 - 7\right)\right) \cdot 3 \cdot \sin\left(x \cdot 15 - 7\right) \cdot \left(-15\right) + \cos\left(x \cdot 15 - 7\right) \cdot \left(-225\right) \cdot 2 \cdot \cos\left(x \cdot 15 - 7\right) \cdot \sin\left(x \cdot 15 - 7\right) \cdot \left(-15\right) \cdot 3 + \sin\left(x \cdot 15 - 7\right) \cdot 3375 \cdot 3 \cdot {\left(\cos\left(x \cdot 15 - 7\right)\right)}^{2} + 2 \cdot \cos\left(x \cdot 15 - 7\right) \cdot \sin\left(x \cdot 15 - 7\right) \cdot \left(-15\right) \cdot 3 \cdot \cos\left(x \cdot 15 - 7\right) \cdot \left(-225\right) $$
+
+\subsection*{Result}
+
+$$ f(x) \approx -0.908659 + \dfrac{18.1455 \cdot {\left(x - 1\right)}^{1}}{1} + \dfrac{1681.78 \cdot {\left(x - 1\right)}^{2}}{2} + \dfrac{\left(-45738.3\right) \cdot {\left(x - 1\right)}^{3}}{6} $$
+
+\subsection*{Folded Result}
+
+$$ f(x) \approx -0.908659 + 18.1455 \cdot \left(x - 1\right) + \dfrac{1681.78 \cdot {\left(x - 1\right)}^{2}}{2} + \dfrac{\left(-45738.3\right) \cdot {\left(x - 1\right)}^{3}}{6} $$
+
+\begin{center}\includegraphics[width=0.9\textwidth]{plot3.png}\end{center}
+\end{document}

@@ -1,0 +1,61 @@
+digraph {
+
+node [shape = Mrecord, fontcolor="black", style="filled"]
+splines = line;
+nodesep = 1.0;
+ranksep = 1.0;
+"node0000015ff4243fe0" [label = "+", fillcolor="#ffffc0", color="#808000"];
+"node0000015ff4243fe0":w -> "node0000015ff423f0c0" [dir = "none", color = "black"];
+"node0000015ff423f0c0" [label = "sin", fillcolor="#ffffc0", color="#808000"];
+"node0000015ff423f0c0":e -> "node0000015ff42444f0" [dir = "none", color = "black"];
+"node0000015ff42444f0" [label = "+", fillcolor="#ffffc0", color="#808000"];
+"node0000015ff42444f0":w -> "node0000015ff42441f0" [dir = "none", color = "black"];
+"node0000015ff42441f0" [label = "*", fillcolor="#ffffc0", color="#808000"];
+"node0000015ff42441f0":w -> "node0000015ff4244460" [dir = "none", color = "black"];
+"node0000015ff4244460" [label = "*", fillcolor="#ffffc0", color="#808000"];
+"node0000015ff4244460":w -> "node0000015ff42440d0" [dir = "none", color = "black"];
+"node0000015ff42440d0" [label = "*", fillcolor="#ffffc0", color="#808000"];
+"node0000015ff42440d0":w -> "node0000015ff42440a0" [dir = "none", color = "black"];
+"node0000015ff42440a0" [label = "5", fillcolor="#c0ffc0", color="#008000"];
+"node0000015ff42440d0":e -> "node0000015ff4244130" [dir = "none", color = "black"];
+"node0000015ff4244130" [label = "^", fillcolor="#ffffc0", color="#808000"];
+"node0000015ff4244130":w -> "node0000015ff4243dd0" [dir = "none", color = "black"];
+"node0000015ff4243dd0" [label = "x", fillcolor="#ffc0c0", color="#800000"];
+"node0000015ff4244130":e -> "node0000015ff4243ec0" [dir = "none", color = "black"];
+"node0000015ff4243ec0" [label = "3", fillcolor="#c0ffc0", color="#008000"];
+"node0000015ff4244460":e -> "node0000015ff4244010" [dir = "none", color = "black"];
+"node0000015ff4244010" [label = "1", fillcolor="#c0ffc0", color="#008000"];
+"node0000015ff42441f0":e -> "node0000015ff4243ef0" [dir = "none", color = "black"];
+"node0000015ff4243ef0" [label = "3", fillcolor="#c0ffc0", color="#008000"];
+"node0000015ff42444f0":e -> "node0000015ff4244220" [dir = "none", color = "black"];
+"node0000015ff4244220" [label = "9", fillcolor="#c0ffc0", color="#008000"];
+"node0000015ff4243fe0":e -> "node0000015ff4243fb0" [dir = "none", color = "black"];
+"node0000015ff4243fb0" [label = "^", fillcolor="#ffffc0", color="#808000"];
+"node0000015ff4243fb0":w -> "node0000015ff4243e00" [dir = "none", color = "black"];
+"node0000015ff4243e00" [label = "cos", fillcolor="#ffffc0", color="#808000"];
+"node0000015ff4243e00":e -> "node0000015ff4243e90" [dir = "none", color = "black"];
+"node0000015ff4243e90" [label = "-", fillcolor="#ffffc0", color="#808000"];
+"node0000015ff4243e90":w -> "node0000015ff4244250" [dir = "none", color = "black"];
+"node0000015ff4244250" [label = "*", fillcolor="#ffffc0", color="#808000"];
+"node0000015ff4244250":w -> "node0000015ff42444c0" [dir = "none", color = "black"];
+"node0000015ff42444c0" [label = "*", fillcolor="#ffffc0", color="#808000"];
+"node0000015ff42444c0":w -> "node0000015ff4244340" [dir = "none", color = "black"];
+"node0000015ff4244340" [label = "*", fillcolor="#ffffc0", color="#808000"];
+"node0000015ff4244340":w -> "node0000015ff4243f50" [dir = "none", color = "black"];
+"node0000015ff4243f50" [label = "*", fillcolor="#ffffc0", color="#808000"];
+"node0000015ff4243f50":w -> "node0000015ff4244070" [dir = "none", color = "black"];
+"node0000015ff4244070" [label = "1", fillcolor="#c0ffc0", color="#008000"];
+"node0000015ff4243f50":e -> "node0000015ff4243e30" [dir = "none", color = "black"];
+"node0000015ff4243e30" [label = "3", fillcolor="#c0ffc0", color="#008000"];
+"node0000015ff4244340":e -> "node0000015ff4243f80" [dir = "none", color = "black"];
+"node0000015ff4243f80" [label = "x", fillcolor="#ffc0c0", color="#800000"];
+"node0000015ff42444c0":e -> "node0000015ff42442e0" [dir = "none", color = "black"];
+"node0000015ff42442e0" [label = "5", fillcolor="#c0ffc0", color="#008000"];
+"node0000015ff4244250":e -> "node0000015ff4243e60" [dir = "none", color = "black"];
+"node0000015ff4243e60" [label = "1", fillcolor="#c0ffc0", color="#008000"];
+"node0000015ff4243e90":e -> "node0000015ff4244520" [dir = "none", color = "black"];
+"node0000015ff4244520" [label = "7", fillcolor="#c0ffc0", color="#008000"];
+"node0000015ff4243fb0":e -> "node0000015ff4244040" [dir = "none", color = "black"];
+"node0000015ff4244040" [label = "3", fillcolor="#c0ffc0", color="#008000"];
+
+}
